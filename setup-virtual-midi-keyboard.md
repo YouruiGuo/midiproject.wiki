@@ -1,4 +1,4 @@
-1. audio midi setup
+1. audio midi setup.
    enable IAC Driver 
 
 2. download vmpk.
